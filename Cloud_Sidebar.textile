@@ -4,16 +4,16 @@
 <li><a href="">Devices</a></li>
 <li><a href="">Device Groups</a></li>
 <li><a href="">User Context</a>
-<ul>
+</ul>
 
 <li><a href="">BLOCKING</a>
 <ul>
 <li><a href="">Bloks</a></li>
-<ul>
+</ul>
 
 <li><a href="">CODING</a>
 <ul>
 <li><a href="">Sketchers</a></li>
 <li><a href="">Examples</a></li>
 <li><a href="">Libraries</a>
-<ul>
+</ul>
