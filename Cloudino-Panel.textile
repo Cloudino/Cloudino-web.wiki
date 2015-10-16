@@ -1,10 +1,4 @@
-				<li><a href="">THINGING</a>
-					<ul>
-						<li><a href="https://github.com/Cloudino/Cloudino-web/wiki/Cloudino-Panel#-devices">Devices</a></li>
-						<li><a href="">Device Groups</a></li>
-						<li><a href="">User Context</a>
-						<li><a href="">Submenu4</a>
-							</ul>
+
 <li><a href="">Cloudino Panel</a></li>
 <li><a href="">THINGING</a>
 <ul>
@@ -37,28 +31,6 @@
 <li><a href="">MQTT Server</a></li>
 <li><a href="">COAP Server</a></li>
 </ul>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 <h1 id="devices"> Devices</h1>
 
