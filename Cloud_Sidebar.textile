@@ -1,3 +1,4 @@
+<style>li{color:red}</style>
 <li><a href="">Cloudino Panel</a></li>
 <li><a href="">THINGING</a>
 <ul>
