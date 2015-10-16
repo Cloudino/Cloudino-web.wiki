@@ -1,5 +1,5 @@
 <style><p>{color:red;}</style>
-<p>lo que sea</p>
+<p style="color:red";>lo que sea</p>
 <li><a href="">Cloudino Panel</a></li>
 <li><a href="">THINGING</a>
 <ul>
