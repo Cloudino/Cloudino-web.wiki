@@ -1,6 +1,6 @@
 				<li><a href="">THINGING</a>
 					<ul>
-						<li><a href="https://github.com/Cloudino/Cloudino-web/wiki/Cloudino-Panel#devices">Devices</a></li>
+						<li><a href="https://github.com/Cloudino/Cloudino-web/wiki/Cloudino-Panel#-devices">Devices</a></li>
 						<li><a href="">Device Groups</a></li>
 						<li><a href="">User Context</a>
 						<li><a href="">Submenu4</a>
