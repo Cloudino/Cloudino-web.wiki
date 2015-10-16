@@ -1,8 +1,19 @@
-<li><a href="">Inicio</a></li>
+<li><a href="">Cloudino Panel</a></li>
 <li><a href="">THINGING</a>
 <ul>
 <li><a href="">Devices</a></li>
 <li><a href="">Device Groups</a></li>
 <li><a href="">User Context</a>
-<li><a href="">Submenu4</a>
+<ul>
+
+<li><a href="">BLOCKING</a>
+<ul>
+<li><a href="">Bloks</a></li>
+<ul>
+
+<li><a href="">CODING</a>
+<ul>
+<li><a href="">Sketchers</a></li>
+<li><a href="">Examples</a></li>
+<li><a href="">Libraries</a>
 <ul>
