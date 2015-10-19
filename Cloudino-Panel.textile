@@ -1,38 +1,10 @@
-
-* <a href="https://github.com/Cloudino/Cloudino-web/wiki/Cloudino-Panel#-devices">Devices</a>
-* <a href="https://github.com/Cloudino/Cloudino-web/wiki/Cloudino-Panel#-cloudinoPanel">Cloudino Panel</a>
 <li><a href="">Cloudino Panel</a></li>
 <li><a href="">THINGING</a>
-<ul>
 <li><a href="https://github.com/Cloudino/Cloudino-web/wiki/Cloudino-Panel#-devices">Devices</a></li>
 <li><a href="">Device Groups</a></li>
 <li><a href="">User Context</a>
-</ul>
 
-<li><a href="">BLOCKING</a>
-<ul>
-<li><a href="">Bloks</a></li>
-</ul>
 
-<li><a href="">CODING</a>
-<ul>
-<li><a href="">Sketchers</a></li>
-<li><a href="">Examples</a></li>
-<li><a href="">Libraries</a>
-</ul>
-
-<li><a href="">CLOUDING</a>
-<ul>
-<li><a href="">Cloud Rules</a></li>
-<li><a href="">Data Sets</a></li>
-</ul>
-
-<li><a href="">LINKING</a>
-<ul>
-<li><a href="">FIWARE ContextBroker</a></li>
-<li><a href="">MQTT Server</a></li>
-<li><a href="">COAP Server</a></li>
-</ul>
 
 <h1 id="devices"> Devices</h1>
 <h2 id="cloudinoPanel"> Cloudino Panel</h2>
