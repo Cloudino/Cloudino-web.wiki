@@ -8,5 +8,5 @@
 
 <h1 id="devices"> Devices</h1>
 
-## id="cloudinoPanel"> Cloudino Panel
+<h1 id="cloudinoPanel"> Cloudino Panel</h1>
 
