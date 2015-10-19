@@ -6,6 +6,34 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 <h1 id="devices"> Devices</h1>
 
 <h1 id="cloudinoPanel"> Cloudino Panel</h1>
