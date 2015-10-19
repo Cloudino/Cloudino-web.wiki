@@ -1,4 +1,6 @@
 
+* <a href="https://github.com/Cloudino/Cloudino-web/wiki/Cloudino-Panel#-devices">Devices</a>
+* <a href="https://github.com/Cloudino/Cloudino-web/wiki/Cloudino-Panel#-cloudinoPanel">Cloudino Panel</a>
 <li><a href="">Cloudino Panel</a></li>
 <li><a href="">THINGING</a>
 <ul>
