@@ -4,7 +4,6 @@
 <li><a href="https://github.com/Cloudino/Cloudino-web/wiki/Cloudino-Panel#-userContext">User Context</a></li>
 
 
-<h1 id="cloudinoPanel"> Cloudino Panel</h1>
 <h2 id="thinging"> THINGING</h2>
 <h2 id="devices"> Devices</h2>
 <h2 id="devicesGroups"> Devices Groups</h2>
