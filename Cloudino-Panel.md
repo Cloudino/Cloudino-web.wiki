@@ -1,4 +1,4 @@
-<li><a href="https://github.com/Cloudino/Cloudino-web/wiki/Cloudino-Panel#-cloudinoPanel">Cloudino Panel</a></li>
+<ul><li><a href="https://github.com/Cloudino/Cloudino-web/wiki/Cloudino-Panel#-cloudinoPanel">Cloudino Panel</a></li></ul>
 <li><a href="https://github.com/Cloudino/Cloudino-web/wiki/Cloudino-Panel#-thinging">THINGING</a>
 <li><a href="https://github.com/Cloudino/Cloudino-web/wiki/Cloudino-Panel#-devices">Devices</a></li>
 <li><a href="https://github.com/Cloudino/Cloudino-web/wiki/Cloudino-Panel#-devicesGroups">Device Groups</a></li>
