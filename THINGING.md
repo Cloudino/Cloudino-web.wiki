@@ -1,7 +1,7 @@
-<ul><li><a href="https://github.com/Cloudino/Cloudino-web/wiki/Cloudino-Panel#-thinging">THINGING</a></ul>
-<li><a href="https://github.com/Cloudino/Cloudino-web/wiki/Cloudino-Panel#-devices">Devices</a></li>
-<li><a href="https://github.com/Cloudino/Cloudino-web/wiki/Cloudino-Panel#-devicesGroups">Device Groups</a></li>
-<li><a href="https://github.com/Cloudino/Cloudino-web/wiki/Cloudino-Panel#-userContext">User Context</a></li>
+<ul><li><a href="https://github.com/Cloudino/Cloudino-web/wiki/THINGING#-thinging">THINGING</a></ul>
+<li><a href="https://github.com/Cloudino/Cloudino-web/wiki/THINGING#-devices">Devices</a></li>
+<li><a href="https://github.com/Cloudino/Cloudino-web/wiki/THINGING#-devicesGroups">Device Groups</a></li>
+<li><a href="https://github.com/Cloudino/Cloudino-web/wiki/THINGING#-userContext">User Context</a></li>
 
 
 <h2 id="thinging"> THINGING</h2>
