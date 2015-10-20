@@ -6,5 +6,5 @@
 
 <h2 id="linking"> LINKING</h2>
 <h2 id="contextBroker"> FIWARE ContextBroker</h2>
-<h2 id="mqttServer"> MQTT Server/h2>
+<h2 id="mqttServer"> MQTT Server</h2>
 <h2 id="coapServer"> COAP Server</h2>
