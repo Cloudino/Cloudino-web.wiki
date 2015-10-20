@@ -1,13 +1,13 @@
-<ul><li><a href="https://github.com/Cloudino/Cloudino-web/wiki/THINGING#-thinging">THINGING</a></ul>
-<li><a href="https://github.com/Cloudino/Cloudino-web/wiki/THINGING#-devices">Devices</a></li>
-<li><a href="https://github.com/Cloudino/Cloudino-web/wiki/THINGING#-devicesGroups">Device Groups</a></li>
-<li><a href="https://github.com/Cloudino/Cloudino-web/wiki/THINGING#-userContext">User Context</a></li>
+<ul><li><a href="https://github.com/Cloudino/Cloudino-web/wiki/CODING#-coding">CODING</a></ul>
+<li><a href="https://github.com/Cloudino/Cloudino-web/wiki/CODING#-sketchers">Sketchers</a></li>
+<li><a href="https://github.com/Cloudino/Cloudino-web/wiki/CODING#-examples">Examples</a></li>
+<li><a href="https://github.com/Cloudino/Cloudino-web/wiki/CODING#-libraries">Libraries</a></li>
 
 
-<h2 id="thinging"> THINGING</h2>
-<h2 id="devices"> Devices</h2>
-<h2 id="devicesGroups"> Devices Groups</h2>
-<h2 id="userContext"> User Context</h2>
+<h2 id="coding"> CODING</h2>
+<h2 id="sketchers"> Sketchers</h2>
+<h2 id="examples"> Examples</h2>
+<h2 id="libraries"> Libraries</h2>
 
 
 
