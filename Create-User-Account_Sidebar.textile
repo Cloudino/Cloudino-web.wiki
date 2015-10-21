@@ -4,19 +4,19 @@
 <a href="https://github.com/Cloudino/Cloudino-web/wiki/THINGING#-devicesGroups">Device Groups</a></br>
 <a href="https://github.com/Cloudino/Cloudino-web/wiki/THINGING#-userContext">User Context</a></br>
 
-<ul><li><a href="https://github.com/Cloudino/Cloudino-web/wiki/BLOCKING">*BLOCKING*</a></li>
+<ul><li><a href="https://github.com/Cloudino/Cloudino-web/wiki/BLOCKING">*BLOCKING*</a></li></ul>
 <a href="https://github.com/Cloudino/Cloudino-web/wiki/BLOCKING#-blocks">Blocks</a></br>
 
-<ul><li><a href="https://github.com/Cloudino/Cloudino-web/wiki/CODING">*CODING*</a></li></li>
+<ul><li><a href="https://github.com/Cloudino/Cloudino-web/wiki/CODING">*CODING*</a></li></ul>
 <a href="https://github.com/Cloudino/Cloudino-web/wiki/CODING#-sketchers">Sketchers</a></br>
 <a href="https://github.com/Cloudino/Cloudino-web/wiki/CODING#-examples">Examples</a></br>
 <a href="https://github.com/Cloudino/Cloudino-web/wiki/CODING#-libraries">Libraries</a></br>
 
-<ul><li><a href="https://github.com/Cloudino/Cloudino-web/wiki/CLOUDING#-clouding">*CLOUDING*</a></li></li>
+<ul><li><a href="https://github.com/Cloudino/Cloudino-web/wiki/CLOUDING#-clouding">*CLOUDING*</a></li></ul>
 <a href="https://github.com/Cloudino/Cloudino-web/wiki/CLOUDING#-cloudRules">Cloud Rules</a></br>
 <a href="https://github.com/Cloudino/Cloudino-web/wiki/CLOUDING#-dataSets">Data Sets</a></br>
 
-<ul><li><a href="https://github.com/Cloudino/Cloudino-web/wiki/LINKING">*LINKING*</a></li></li>
+<ul><li><a href="https://github.com/Cloudino/Cloudino-web/wiki/LINKING">*LINKING*</a></li></ul>
 <a href="https://github.com/Cloudino/Cloudino-web/wiki/LINKING#-contextBroker">FIWARE ContextBroker</a></br>
 <a href="https://github.com/Cloudino/Cloudino-web/wiki/LINKING#-mqttServer">MQTT Server</a></br>
 <a href="https://github.com/Cloudino/Cloudino-web/wiki/LINKING#-coapServer">COAP Server</a></br>
